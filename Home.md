@@ -1,11 +1,13 @@
 Welcome to the ChalkChain wiki!
 
-Big TODOs:
-* Clean up individual components.
-* Implementing drawing canvas.
-* Define serialization for drawn images.
-* Fetch images and words in draw/guess phases.
+# Known Issues:
+* Drawing phase is really ugly for mobile users.
 
-Low priority TODOs:
-* Write Wiki.
-* Migrate all server functionality to firebase cloud functions because the server is unsalvageable.
+# Wishlist:
+* Migrate server functionality to cloud functions.
+
+# Design overview:
+TODO
+
+# Installation:
+TODO
