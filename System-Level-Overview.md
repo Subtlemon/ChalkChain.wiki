@@ -2,8 +2,7 @@
 
 ## Project Stack
 * Front end (client): React (javascript)
-* Back end (server): Flask (python)
-  * Note: I apologize for the state of the server. It was a mistake.
+* Back end (server): None
 * Database: Firebase
 
 ## Module Interaction
@@ -15,9 +14,9 @@ This project does not follow the standard client-server-database flow, because I
 
 ### Design
 * Client connects directly to Firebase to listen for real-time updates.
+* Client connects directly to Firebase to indicate presence.
 * Client directly pushes data (drawings, images, etc.) to Firebase.
-* Client POSTs to server to indicate readiness and progress through the phases.
-* Server writes to Firebase to update client state.
-  * Note: This functionality should be achievable with Firebase Cloud Functions, with some data restructuring.
+* Client listens to presence to progress through stages.
+* Cloud functions listen to presence to clean up unused resources.
 
 There is no authentication anywhere in this process.
