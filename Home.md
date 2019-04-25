@@ -7,7 +7,8 @@ Welcome to the ChalkChain wiki!
 * Negative server responses all just say "Bad Request".
 
 # Wishlist:
-* Migrate server functionality to cloud functions.
+* Migrated server functionality to cloud functions. Installation and High Level Overview are now outdated.
+
 
 # Design overview:
 * [High Level](System-Level-Overview)
