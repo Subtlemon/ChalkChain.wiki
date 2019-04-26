@@ -83,4 +83,4 @@ View game results.
 
 * Renders GUI to view entire chain at a time.
 * Establishes listener to share current chain view with other players.
-* Moves back to [RoomComponent.js](roomcomponentjs) via callback.
+* Moves back to [RoomComponent.js](#roomcomponentjs) via callback.
