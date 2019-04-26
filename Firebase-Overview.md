@@ -9,16 +9,18 @@ Contains all data associated with a given room.
 
 ## /rooms/{roomName}/users
 
-Contains presence of all users in the room, regardless of whether or not they're in game.
+Contains presence of all users in the [room](#roomsroomname), regardless of whether or not they're in game.
 
 #### Data
 
 * User ID and nickname of all users.
 
-#### Cloud Function Triggers
+#### Listeners
 
 * onDelete
-  * Deletes the parent [room](#roomsroomname)
+  * Cloud Function Trigger to delete the parent [room](#roomsroomname).
+* 'value'
+  * Client listener to update [lobby](Client-Module-Level-Overview#roomcomponentjs).
 
 ## /rooms/{roomName}/game
 
@@ -32,6 +34,13 @@ Contains information associated with an active game. Games cannot start if this 
 * [settings](#roomsroomnamegamesettings)
 
 ## /rooms/{roomName}/game/activePlayers
+
+Contains presence of all users in game.
+
+#### Listeners
+
+* onDelete
+  * Cloud Function Trigger to delete the parent [game](#roomsroomnamegame).
 
 ## /rooms/{roomName}/game/chains
 
