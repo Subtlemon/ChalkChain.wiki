@@ -1,4 +1,18 @@
-Individual components with their responsibilities and children.
+# Component Tree Overview
+
+* [App.js](#appjs)
+  * Entry.js
+  * [RoomComponent.js](#roomcomponentjs)
+  * [GameComponent.js](#gamecomponentjs)
+    * [StartComponent.js](#startcomponentjs)
+    * GamePhaseComponent.js
+      * [DrawComponent.js](#drawcomponentjs)
+        * DrawCanvas.js
+      * [GuessComponent.js](#guesscomponentjs)
+    * [SpectateComponent.js](#spectatecomponent)
+      * ChainLinkView.js
+
+# Component Level Overview
 
 ## App.js
 
