@@ -4,14 +4,14 @@ Individual components with their responsibilities and children.
 
 Main component of the React App.
 
-### Responsibilities
+#### Responsibilities
 
 * Creates or joins rooms in Firebase, then holds a reference to the Firebase room.
 * Establishes user's presence in room in Firebase.
 * Establishes listener for game settings to start game.
 * Renders one of its direct children based on current state.
 
-### Direct Children
+#### Direct Children
 
 * Entry.js (GUI for user inputted room name and nickname).
 * [RoomComponent.js](#roomcomponentjs)
@@ -21,7 +21,7 @@ Main component of the React App.
 
 Waiting lobby.
 
-### Responsibilities
+#### Responsibilities
 
 * Renders GUI for users with presence in room.
 * Renders GUI for shared game settings.
@@ -31,14 +31,13 @@ Waiting lobby.
 
 Game Manager.
 
-### Responsibilities
+#### Responsibilities
 
 * Establishes user presence under "activePlayers" in game in Firebase.
-* Establishes user presence under "notReady" in game in Firebase.
 * Establishes listener to progress state (change chains) when no players have presence as "notReady".
 * Renders one of its direct children based on current state.
 
-### Direct Children
+#### Direct Children
 
 * [StartComponent.js](#startcomponentjs)
 * GamePhaseComponent.js (switches between drawing or guessing phase based on latest entry in chain).
@@ -50,27 +49,38 @@ Game Manager.
 
 Start a chalk chain.
 
-### Responsibilities
+#### Responsibilities
 
 * Renders GUI for user inputted initial word/phrase.
+* Establishes user presence under "notReady" until ready.
 * Pushes new chain into "chains" in game in Firebase.
 
 ## DrawComponent.js
 
 Add a drawing to the current chain.
 
-### Responsibilities
+#### Responsibilities
 
 * Renders GUI for users to draw the latest word/phrase in the current chain.
+* Establishes user presence under "notReady" until ready.
 * Add the new image to the current chain.
 
 ## GuessComponent.js
 
 Add a guess to the current chain.
 
-## Responsibilities
+#### Responsibilities
 
 * Renders GUI for users to guess the latest image in the current chain.
+* Establishes user presence under "notReady" until ready.
 * Add the word/phrase to the current chain.
 
 ## SpectateComponent.js
+
+View game results.
+
+#### Responsibilities
+
+* Renders GUI to view entire chain at a time.
+* Establishes listener to share current chain view with other players.
+* Moves back to [RoomComponent.js](roomcomponentjs) via callback.
