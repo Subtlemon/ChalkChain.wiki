@@ -9,7 +9,7 @@
       * [DrawComponent.js](#drawcomponentjs)
         * DrawCanvas.js
       * [GuessComponent.js](#guesscomponentjs)
-    * [SpectateComponent.js](#spectatecomponent)
+    * [SpectateComponent.js](#spectatecomponentjs)
       * ChainLinkView.js
 
 # Component Level Overview
@@ -57,7 +57,7 @@ Game Manager.
 * GamePhaseComponent.js (switches between drawing or guessing phase based on latest entry in chain).
   * [DrawComponent.js](#drawcomponentjs)
   * [GuessComponent.js](#guesscomponentjs)
-* [SpectateComponent.js](#spectatecomponent)
+* [SpectateComponent.js](#spectatecomponentjs)
 
 ## StartComponent.js
 
