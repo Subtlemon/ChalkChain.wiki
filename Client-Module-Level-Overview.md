@@ -6,8 +6,10 @@ Main component of the React App.
 
 ## Responsibilities
 
-* Create or join rooms in Firebase, and hold a reference to the room in state.
-* Flows between its children based on user triggered events.
+* Create or join rooms in Firebase, and hold a reference to the Firebase room.
+* Establishes user's presence in Firebase.
+* Establishes listener for game settings to start game.
+* Renders one of its direct children based on current state.
 
 ## Direct Children
 
@@ -17,6 +19,18 @@ Main component of the React App.
 
 # Entry.js
 
+## Responsibilities
+
+* Renders GUI for user inputted room name and nickname.
+
 # RoomComponent.js
+
+Waiting lobby.
+
+## Responsibilities
+
+* Renders GUI for users with presence in room.
+* Renders GUI for shared game settings.
+* Writes game settings to trigger game start in [App.js](#appjs).
 
 # GameComponent.js
