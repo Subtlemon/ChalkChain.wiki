@@ -4,7 +4,7 @@ Contains all data associated with a given room.
 
 #### Children
 
-* [users](roomsroomnameusers)
+* [users](#roomsroomnameusers)
 
 ## /rooms/{roomName}/users
 
