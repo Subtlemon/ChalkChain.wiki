@@ -44,6 +44,33 @@ Contains presence of all users in game.
 
 ## /rooms/{roomName}/game/chains
 
+Contains all chain data in the current game.
+
+#### Data
+
+* A list of chains, which each contain a list of chain links.
+  Each chain link contains a word/phrase or image, and the ID of the user that guessed/drew it.
+
 ## /rooms/{roomName}/game/notReady
 
+Contains presence of all users not ready to progress.
+
+#### Listeners
+
+* 'value'
+  * Client listener to progress through the game.
+
 ## /rooms/{roomName}/game/settings
+
+Contains settings for the current game.
+
+#### Data
+
+* order (the order in which players will progress through the chains)
+* players (list of players that started the game)
+* Misc data (such as drawTime, the maximum allocated time to draw your word/phrase)
+
+#### Listener
+
+* 'value'
+  * Client listener to progress to [game phase](Client-Module-Level-Overview#appjs).
