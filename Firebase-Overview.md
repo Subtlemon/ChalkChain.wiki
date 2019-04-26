@@ -1,3 +1,15 @@
+# JSON Tree Overview
+
+* [/rooms/{roomName}](#roomsroomname)
+  * [users](#roomsroomnameusers)
+  * [game](#roomsroomnamegame)
+    * [activePlayers](#roomsroomnamegameactiveplayers)
+    * [chains](#roomsroomnamegamechains)
+    * [notReady](#roomsroomnamegamenotready)
+    * [settings](#roomsroomnamegamesettings)
+
+# Node Descriptions
+
 ## /rooms/{roomName}
 
 Contains all data associated with a given room.
