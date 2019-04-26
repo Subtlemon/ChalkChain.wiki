@@ -1,6 +1,4 @@
-# Installation
-
-## Prerequisites
+# Prerequisites
 
 Highly recommend doing all this in an Anaconda environment.
 
@@ -12,6 +10,8 @@ Highly recommend doing all this in an Anaconda environment.
 `conda install python`
 * gcloud (optional, only if you're deploying to GAE)
   * https://cloud.google.com/sdk/docs/quickstart-linux
+
+# Development setup
 
 ## Build React Application
 
@@ -44,6 +44,16 @@ Highly recommend doing all this in an Anaconda environment.
 `firebase init`
 4. Deploy. If you make changes to cloud functions, you will have to deploy again.  
 `firebase deploy`
+
+# Deployment
+
+## Deploy to GitHub Pages
+
+1. cd to client directory.
+2. (Optional) Change the "homepage" setting in package.json.
+3. Deploy.  
+`npm run deploy`
+4. View by visiting the "homepage" listed in package.json.
 
 ## Deploy to Google App Engine
 
