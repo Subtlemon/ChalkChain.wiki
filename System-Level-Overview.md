@@ -24,7 +24,7 @@ There is no authentication anywhere in this process.
 
 1. Users start at entry point, where they can enter room name and nickname.
 2. User triggers entry to [lobby](Client-Module-Level-Overview#roomcomponentjs) via callback.
-3. A user in the same lobby triggers entry to [game](Client-Module-Level-Overview#gamecomponentjs) via Firebase write.
+3. A user triggers entry for entire lobby to [game](Client-Module-Level-Overview#gamecomponentjs) via Firebase write.
 4. At each game phase, users add to their current chain. In the first phase, users each create a chain.
 5. Users indicate readiness at each game phase by removing themselves from a [notReady](Firebase-Overview#roomsroomnamegamenotready) Firebase node.  
 Users progress through game phases when they notice the Firebase node disappear.  
