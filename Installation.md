@@ -62,7 +62,6 @@ Highly recommend doing all this in an Anaconda environment.
    2. Deploy locally.  
    `dev_appserver.py app.yaml`
    3. View by visiting localhost:8080 (default) in any browser.
-   4. Initialize 
 2. Deploy.  
 `gcloud app deploy`
 3. View by visiting http://[YOUR_PROJECT_ID].appspot.com
