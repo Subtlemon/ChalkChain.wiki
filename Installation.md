@@ -3,7 +3,7 @@
 Highly recommend doing all this in an Anaconda environment.
 
 * npm package manager  
-`conda install noddjs`
+`conda install nodejs`
 * firebase Realtime Database (not Firestore)
   * https://cloud.google.com/solutions/using-firebase-real-time-events-app-engine
 * Python 2.7 (optional, only if you're deploying to GAE)  
